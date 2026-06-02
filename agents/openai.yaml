@@ -1,0 +1,4 @@
+interface:
+  display_name: "WJX Submit"
+  short_description: "Parse and submit WJX surveys with verified answer serialization."
+  default_prompt: "Use this skill to parse a 问卷星/WJX survey, verify answer serialization, generate submitdata, and submit it safely."
